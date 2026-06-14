@@ -10,8 +10,10 @@ from app.services.order_service import (
     get_orders_by_customer
 )
 
-router = APIRouter(tags=["Orders"])
-
+router = APIRouter(
+    prefix="/api/v1",
+    tags=["Orders v1"]
+)
 
 @router.post(
     "/orders",
